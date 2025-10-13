@@ -1,0 +1,110 @@
+Custom Software License Agreement
+Copyright (c) 2025 Tran Ngoc Nhat Quang. All rights reserved.
+
+================================================================================
+IMPORTANT: READ CAREFULLY BEFORE USING THIS SOFTWARE
+================================================================================
+
+This is a proprietary software license agreement. By installing, copying, or
+using this software, you agree to be bound by the terms of this license.
+
+1. DEFINITIONS
+   "Software" refers to the compiled JavaScript files, TypeScript definitions,
+   and documentation provided in this package.
+   "Source Code" refers to the original TypeScript source code, build
+   configurations, and internal implementation details.
+   "You" refers to the individual or entity using this Software.
+
+2. GRANT OF LICENSE
+   Subject to the terms of this Agreement, the copyright holder grants you a
+   limited, non-exclusive, non-transferable license to:
+
+   a) Install and use the Software in your applications
+   b) Distribute the Software as part of your applications
+   c) Use the Software for commercial purposes
+
+3. RESTRICTIONS
+   You may NOT:
+
+   a) Reverse engineer, decompile, or disassemble the Software
+   b) Attempt to derive the Source Code from the compiled Software
+   c) Copy, modify, or create derivative works based on the Software's
+   internal implementation
+   d) Remove or alter any copyright, trademark, or other proprietary notices
+   e) Republish the Software under a different name or package
+   f) Use the Software's algorithms or logic to create competing products
+   g) Extract, copy, or reuse any portion of the Software's code structure
+   h) Benchmark or analyze the Software for the purpose of creating similar
+   products
+   i) Share, sell, or distribute the Source Code if obtained
+   j) Use automated tools to deobfuscate or beautify the minified code
+
+4. INTELLECTUAL PROPERTY
+   All rights, title, and interest in and to the Software, including all
+   intellectual property rights, remain with the copyright holder. This
+   license does not grant you any rights to patents, copyrights, trade
+   secrets, trademarks, or any other rights in respect to the Software.
+
+5. SOURCE CODE PROTECTION
+   The Source Code is confidential and proprietary. The Software is
+   distributed in compiled and minified form only. Any attempt to access,
+   reconstruct, or reverse engineer the Source Code is strictly prohibited
+   and may result in legal action.
+
+6. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+   WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF
+   OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+7. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY SPECIAL, INDIRECT,
+   INCIDENTAL, OR CONSEQUENTIAL DAMAGES WHATSOEVER (INCLUDING, WITHOUT
+   LIMITATION, DAMAGES FOR LOSS OF BUSINESS PROFITS, BUSINESS INTERRUPTION,
+   LOSS OF BUSINESS INFORMATION, OR ANY OTHER PECUNIARY LOSS) ARISING OUT OF
+   THE USE OF OR INABILITY TO USE THIS SOFTWARE.
+
+8. TERMINATION
+   This license is effective until terminated. Your rights under this license
+   will terminate automatically without notice if you fail to comply with any
+   of its terms. Upon termination, you must destroy all copies of the Software.
+
+9. LEGAL ENFORCEMENT
+   Violation of this license agreement may result in:
+
+   - Immediate termination of your license
+   - Civil liability for damages
+   - Criminal prosecution under applicable laws
+   - Injunctive relief to prevent further violations
+
+10. UPDATES AND SUPPORT
+    The copyright holder reserves the right to update, modify, or discontinue
+    the Software at any time. No promise of support, maintenance, updates, or
+    future releases is made.
+
+11. EXPORT COMPLIANCE
+    You agree to comply with all applicable export laws and regulations.
+
+12. GOVERNING LAW
+    This Agreement shall be governed by and construed in accordance with the
+    laws of [Your Country/State], without regard to its conflict of law
+    provisions.
+
+13. ENTIRE AGREEMENT
+    This Agreement constitutes the entire agreement between you and the
+    copyright holder regarding the Software and supersedes all prior
+    agreements and understandings.
+
+================================================================================
+CONTACT INFORMATION
+================================================================================
+For licensing inquiries, support, or to report violations:
+Email: nhatquang1397@gmail.com
+
+By using this Software, you acknowledge that you have read this Agreement,
+understand it, and agree to be bound by its terms and conditions.
+
+Last Updated: 2025-10-13
